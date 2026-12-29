@@ -1,6 +1,10 @@
-#Python
+# Environment
+.env
+
+# Python
 *.pyc
 *.pyo
 *.pyd
 __pycache__/
 .venv/
+
